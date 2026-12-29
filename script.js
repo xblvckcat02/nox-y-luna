@@ -4,16 +4,25 @@ document.addEventListener('DOMContentLoaded', () => {
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.querySelector('.nav-links');
 
-  if (menuToggle) {
+  function setMenuOpen(open) {
+    navLinks.classList.toggle('active', open);
+    if (menuToggle) {
+      menuToggle.setAttribute('aria-expanded', String(open));
+      menuToggle.setAttribute('aria-label', open ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
+    }
+  }
+
+  if (menuToggle && navLinks) {
+    setMenuOpen(navLinks.classList.contains('active'));
     menuToggle.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
+      setMenuOpen(!navLinks.classList.contains('active'));
     });
   }
 
   // Cerrar menú al hacer click en un enlace
   document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => {
-      navLinks.classList.remove('active');
+      setMenuOpen(false);
     });
   });
 
@@ -69,6 +78,7 @@ document.addEventListener('DOMContentLoaded', () => {
       `;
       const bigImg = document.createElement('img');
       bigImg.src = img.src;
+      bigImg.alt = img.alt;
       bigImg.style.maxWidth = '90%';
       bigImg.style.maxHeight = '90%';
       bigImg.style.borderRadius = '12px';

@@ -5,6 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nox y Luna | Aprende Python jugando</title>
   <meta name="description" content="Nox y Luna es un RPG 8-bit de Halloween donde aprendes Python mientras ayudas a Nox a rescatar a su hermana Luna.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="canonical" href="https://xblvckcat02.github.io/nox-y-luna/">
+  <meta property="og:title" content="Nox y Luna | Aprende Python jugando">
+  <meta property="og:description" content="Nox y Luna es un RPG 8-bit de Halloween donde aprendes Python mientras ayudas a Nox a rescatar a su hermana Luna.">
+  <meta property="og:url" content="https://xblvckcat02.github.io/nox-y-luna/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="Nox y Luna">
+  <meta property="og:image" content="https://xblvckcat02.github.io/nox-y-luna/assets/og-compartir.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Título de Nox y Luna junto a Nox y Luna bajo la luna llena, en un paisaje nocturno de Halloween con calabazas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nox y Luna | Aprende Python jugando">
+  <meta name="twitter:description" content="Nox y Luna es un RPG 8-bit de Halloween donde aprendes Python mientras ayudas a Nox a rescatar a su hermana Luna.">
+  <meta name="twitter:url" content="https://xblvckcat02.github.io/nox-y-luna/">
+  <meta name="twitter:image" content="https://xblvckcat02.github.io/nox-y-luna/assets/og-compartir.jpg">
+  <meta name="twitter:image:alt" content="Título de Nox y Luna junto a Nox y Luna bajo la luna llena, en un paisaje nocturno de Halloween con calabazas">
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,21 +36,21 @@
   <nav id="navbar">
     <div class="nav-container">
       <a href="#inicio" class="logo">Nox y Luna</a>
-      <div class="nav-links">
+      <div class="nav-links" id="navLinks">
         <a href="#historia">Historia</a>
         <a href="#personajes">Personajes</a>
         <a href="#jugabilidad">Jugabilidad</a>
         <a href="#galeria">Galería</a>
         <a href="#conseguir">Consíguelo</a>
       </div>
-      <button class="menu-toggle" id="menuToggle">☰</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navLinks">☰</button>
     </div>
   </nav>
 
   <!-- Hero -->
   <section id="inicio" class="hero">
     <div class="hero-content">
-      <img src="assets/logo.jpg" alt="Nox y Luna Logo" class="hero-logo">
+      <img src="assets/logo.jpg" fetchpriority="high" alt="Nox y Luna Logo" class="hero-logo">
       <h1>Nox y Luna</h1>
       <p class="tagline">Aprende Python rescatando a Luna en un mundo de Halloween</p>
       <p class="subtitle">Un RPG 8-bit encantador donde programas tu camino hacia la victoria</p>
@@ -50,7 +71,7 @@
           <p>Su hermano mayor <strong>Nox</strong>, un gato negro de ojos ámbar y bufanda naranja, debe aprender los secretos de <strong>Python</strong> para atravesar el bosque encantado, derrotar fantasmas y calabazas, y rescatar a su hermana.</p>
           <p>Cada línea de código que escribes te acerca más a Luna. Es un juego educativo con alma de RPG clásico, ambientado en un mundo spooky pero adorable.</p>
         </div>
-        <img src="assets/python-scene.jpg" alt="Nox aprendiendo Python" class="story-image">
+        <img loading="lazy" decoding="async" src="assets/python-scene.jpg" alt="Nox aprendiendo Python" class="story-image">
       </div>
     </div>
   </section>
@@ -61,7 +82,7 @@
       <h2>Personajes</h2>
       <div class="characters-grid">
         <div class="character-card" data-character="nox">
-          <img src="assets/nox.jpg" alt="Nox">
+          <img loading="lazy" decoding="async" src="assets/nox.jpg" alt="Nox">
           <h3>Nox</h3>
           <p>El protagonista. Gato negro valiente con bufanda naranja y ojos ámbar. Aprende Python para salvar a su hermana.</p>
           <div class="character-details">
@@ -70,7 +91,7 @@
           </div>
         </div>
         <div class="character-card" data-character="luna">
-          <img src="assets/luna.jpg" alt="Luna">
+          <img loading="lazy" decoding="async" src="assets/luna.jpg" alt="Luna">
           <h3>Luna</h3>
           <p>La hermana menor. Gatita crema con listón rosa. Dulce, curiosa y esperando ser rescatada.</p>
           <div class="character-details">
@@ -79,7 +100,7 @@
           </div>
         </div>
         <div class="character-card" data-character="crow">
-          <img src="assets/crow.jpg" alt="Cuervo Coronado">
+          <img loading="lazy" decoding="async" src="assets/crow.jpg" alt="Cuervo Coronado">
           <h3>Cuervo Coronado</h3>
           <p>El jefe final. Un cuervo oscuro con corona dorada y ojos rojos que domina el bosque de Halloween.</p>
           <div class="character-details">
@@ -134,12 +155,14 @@ def mover(direccion):
     <div class="container">
       <h2>Galería</h2>
       <div class="gallery">
-        <img src="assets/nox.jpg" alt="Nox" class="gallery-img">
-        <img src="assets/luna.jpg" alt="Luna" class="gallery-img">
-        <img src="assets/crow.jpg" alt="Cuervo" class="gallery-img">
-        <img src="assets/enemies.jpg" alt="Enemigos" class="gallery-img">
-        <img src="assets/python-scene.jpg" alt="Escena Python" class="gallery-img">
-        <img src="assets/bg.jpg" alt="Fondo" class="gallery-img">
+        <img loading="lazy" decoding="async" src="assets/nox.jpg" alt="Nox" class="gallery-img">
+        <img loading="lazy" decoding="async" src="assets/luna.jpg" alt="Luna" class="gallery-img">
+        <img loading="lazy" decoding="async" src="assets/crow.jpg" alt="Cuervo" class="gallery-img">
+        <img loading="lazy" decoding="async" src="assets/enemies.jpg" alt="Enemigos" class="gallery-img">
+        <img loading="lazy" decoding="async" src="assets/python-scene.jpg" alt="Escena Python" class="gallery-img">
+        <img loading="lazy" decoding="async" src="assets/bg.jpg" alt="Fondo" class="gallery-img">
+        <img loading="lazy" decoding="async" src="assets/galeria-exploracion-plataformas.jpg" alt="Nox y Luna recorren un nivel de plataformas entre fantasmas y calabazas" class="gallery-img">
+        <img loading="lazy" decoding="async" src="assets/galeria-luna-ayuda-nox-programar.jpg" alt="Luna ayuda a Nox a programar frente a una computadora" class="gallery-img">
       </div>
     </div>
   </section>
