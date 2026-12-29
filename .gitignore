@@ -1,0 +1,32 @@
+# Variables y secretos
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos locales de editores
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencias, registros y archivos temporales
+node_modules/
+__pycache__/
+*.log
+*.tmp
+*.bak
+
+# Copias y empaquetados
+*.zip
