@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nox y Luna | Aprende Python jugando</title>
+  <meta name="description" content="Nox y Luna es un RPG 8-bit de Halloween donde aprendes Python mientras ayudas a Nox a rescatar a su hermana Luna.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="logo">Nox y Luna</a>
+      <div class="nav-links">
+        <a href="#historia">Historia</a>
+        <a href="#personajes">Personajes</a>
+        <a href="#jugabilidad">Jugabilidad</a>
+        <a href="#galeria">Galería</a>
+        <a href="#conseguir">Consíguelo</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <img src="assets/logo.jpg" alt="Nox y Luna Logo" class="hero-logo">
+      <h1>Nox y Luna</h1>
+      <p class="tagline">Aprende Python rescatando a Luna en un mundo de Halloween</p>
+      <p class="subtitle">Un RPG 8-bit encantador donde programas tu camino hacia la victoria</p>
+      <div class="hero-buttons">
+        <a href="#conseguir" class="btn btn-primary">Jugar ahora</a>
+        <a href="#historia" class="btn btn-secondary">Conoce la historia</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Historia -->
+  <section id="historia" class="section">
+    <div class="container">
+      <h2>La Historia</h2>
+      <div class="story-grid">
+        <div class="story-text">
+          <p>En una noche de Halloween, la pequeña <strong>Luna</strong> (una gatita de pelaje crema con listón rosa) es capturada por el temible <strong>Cuervo Coronado</strong>.</p>
+          <p>Su hermano mayor <strong>Nox</strong>, un gato negro de ojos ámbar y bufanda naranja, debe aprender los secretos de <strong>Python</strong> para atravesar el bosque encantado, derrotar fantasmas y calabazas, y rescatar a su hermana.</p>
+          <p>Cada línea de código que escribes te acerca más a Luna. Es un juego educativo con alma de RPG clásico, ambientado en un mundo spooky pero adorable.</p>
+        </div>
+        <img src="assets/python-scene.jpg" alt="Nox aprendiendo Python" class="story-image">
+      </div>
+    </div>
+  </section>
+
+  <!-- Personajes -->
+  <section id="personajes" class="section dark-section">
+    <div class="container">
+      <h2>Personajes</h2>
+      <div class="characters-grid">
+        <div class="character-card" data-character="nox">
+          <img src="assets/nox.jpg" alt="Nox">
+          <h3>Nox</h3>
+          <p>El protagonista. Gato negro valiente con bufanda naranja y ojos ámbar. Aprende Python para salvar a su hermana.</p>
+          <div class="character-details">
+            <span>Rol: Héroe</span>
+            <span>Habilidad: Programación</span>
+          </div>
+        </div>
+        <div class="character-card" data-character="luna">
+          <img src="assets/luna.jpg" alt="Luna">
+          <h3>Luna</h3>
+          <p>La hermana menor. Gatita crema con listón rosa. Dulce, curiosa y esperando ser rescatada.</p>
+          <div class="character-details">
+            <span>Rol: A rescatar</span>
+            <span>Personalidad: Adorable</span>
+          </div>
+        </div>
+        <div class="character-card" data-character="crow">
+          <img src="assets/crow.jpg" alt="Cuervo Coronado">
+          <h3>Cuervo Coronado</h3>
+          <p>El jefe final. Un cuervo oscuro con corona dorada y ojos rojos que domina el bosque de Halloween.</p>
+          <div class="character-details">
+            <span>Rol: Jefe</span>
+            <span>Dificultad: Alta</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jugabilidad -->
+  <section id="jugabilidad" class="section">
+    <div class="container">
+      <h2>Cómo se Juega</h2>
+      <div class="features">
+        <div class="feature">
+          <div class="feature-icon">🎮</div>
+          <h3>RPG 8-bit</h3>
+          <p>Explora un mundo de Halloween estilo Pokémon con combates y exploración.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🐍</div>
+          <h3>Aprende Python</h3>
+          <p>Resuelve desafíos de programación reales para avanzar y desbloquear habilidades.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">👻</div>
+          <h3>Enemigos Encantadores</h3>
+          <p>Enfréntate a fantasmas, calabazas y el Cuervo Coronado en batallas memorables.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🌙</div>
+          <h3>Historia Emotiva</h3>
+          <p>Una aventura de hermanos con ambiente spooky pero cálido y motivador.</p>
+        </div>
+      </div>
+      <div class="code-preview">
+        <h3>Ejemplo de desafío en el juego</h3>
+        <pre><code># Ayuda a Nox a moverse
+def mover(direccion):
+    if direccion == "norte":
+        return "Nox avanza hacia el bosque"
+    # Completa la función...
+</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section id="galeria" class="section dark-section">
+    <div class="container">
+      <h2>Galería</h2>
+      <div class="gallery">
+        <img src="assets/nox.jpg" alt="Nox" class="gallery-img">
+        <img src="assets/luna.jpg" alt="Luna" class="gallery-img">
+        <img src="assets/crow.jpg" alt="Cuervo" class="gallery-img">
+        <img src="assets/enemies.jpg" alt="Enemigos" class="gallery-img">
+        <img src="assets/python-scene.jpg" alt="Escena Python" class="gallery-img">
+        <img src="assets/bg.jpg" alt="Fondo" class="gallery-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="conseguir" class="section cta-section">
+    <div class="container">
+      <h2>¿Listo para la aventura?</h2>
+      <p>Únete a Nox en su misión y aprende Python de la forma más divertida.</p>
+      <a href="https://hotmart.com" target="_blank" class="btn btn-primary large">Consigue Nox y Luna en Hotmart</a>
+      <p class="small-note">Reemplaza el enlace con tu URL real de Hotmart cuando esté lista.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>Nox y Luna © 2026 — Un juego para aprender Python con el corazón.</p>
+      <p>Hecho con amor para futuros programadores.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
