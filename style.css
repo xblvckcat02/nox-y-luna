@@ -1,0 +1,17 @@
+/* Paleta oficial Nox y Luna */
+:root {
+  --night-plum: #140c18;
+  --pumpkin: #f08a2a;
+  --moon-gold: #f2c14e;
+  --cream: #f6edd8;
+  --violet: #2a1833;
+  --text: #f6edd8;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Outfit', system-ui, sans-serif; background-color: var(--night-plum); color: var(--text); line-height: 1.6; }
+h1, h2, h3 { font-family: 'Press Start 2P', cursive; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+#navbar { position: fixed; top: 0; width: 100%; background: rgba(20, 12, 24, 0.95); z-index: 1000; }
+.hero { min-height: 100vh; background: linear-gradient(rgba(20, 12, 24, 0.7), rgba(20, 12, 24, 0.85)), url('assets/bg.jpg') center/cover; display: flex; align-items: center; justify-content: center; text-align: center; padding: 6rem 1.5rem; }
+.btn-primary { background: var(--pumpkin); color: var(--night-plum); padding: 0.9rem 1.8rem; border-radius: 8px; text-decoration: none; }
+/* Full styles will be updated in next commit if truncated */
